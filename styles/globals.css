@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segooe UI, Roboto, Helvetica, Arial,
+    sans-serif;
+}
+a {
+  color: #0070f3;
+  text-decoration: none;
+}
+label {
+  display: block;
+  margin-top: 8px;
+}
+input {
+  padding: 8px;
+  margin-top: 4px;
+  width: 100%;
+  max-width: 320px;
+}
+button {
+  margin-top: 12px;
+  padding: 8px 12px;
+}
