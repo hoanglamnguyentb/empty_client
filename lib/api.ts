@@ -1,5 +1,5 @@
 const BASE =
-  process.env.NEXT_PUBLIC_BASE_API_URL || 'https://localhost:5286/api';
+  process.env.NEXT_PUBLIC_BASE_API_URL || 'https://localhost:7116/api';
 console.log('BASE', BASE);
 
 export const api = {

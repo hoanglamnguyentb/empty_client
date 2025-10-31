@@ -1,4 +1,6 @@
 import './globals.css';
+import { AntdRegistry } from '@ant-design/nextjs-registry';
+import Providers from './providers';
 
 export const metadata = {
   title: 'MyProject',
@@ -13,9 +15,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <main style={{ maxWidth: 960, margin: '0 auto', padding: 24 }}>
-          <h1>MyProject</h1>
-          {children}
+        <main className="h-screen">
+          <AntdRegistry>
+            <Providers>{children}</Providers>
+          </AntdRegistry>
         </main>
       </body>
     </html>
