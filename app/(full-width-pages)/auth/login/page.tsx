@@ -5,6 +5,8 @@ import { Form, Input, Checkbox, Button, FormProps, message } from 'antd';
 import React, { useEffect } from 'react';
 
 const LoginPage = () => {
+  console.log('RSC Check:', typeof window);
+
   useEffect(() => {
     message.success('HELLO');
   }, []);

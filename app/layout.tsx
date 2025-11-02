@@ -1,4 +1,5 @@
 import './globals.css';
+import 'antd/dist/reset.css';
 import { AntdRegistry } from '@ant-design/nextjs-registry';
 import Providers from './providers';
 
