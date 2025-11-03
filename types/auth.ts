@@ -6,7 +6,7 @@ export interface LoginRequest {
 
 export interface LoginData {
   email: string;
-  // Nếu có token thì thêm: token?: string;
+  token?: string;
 }
 
 export interface RegisterRequest {
@@ -19,4 +19,12 @@ export interface RegisterRequest {
 export interface RegisterResponse {
   message: string;
   userId: number | string;
+}
+
+export interface UserProfile {
+  email: string;
+  fullName?: string;
+  avatarUrl?: string;
+  roles: string[];
+  permissions: string[];
 }
